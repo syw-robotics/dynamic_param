@@ -1,0 +1,41 @@
+parameters:
+  - name: gain
+    type: float
+    default: 1.0
+    description: Gain Param
+    range:
+      from: 0.0
+      to: 100.0
+      step: 0.1
+    
+  - name: threshold
+    type: float
+    default: 50.0
+    description: Threshold Param
+    range:
+      from: 0.0
+      to: 100.0
+      step: 2.0
+    
+  - name: mode
+    type: int
+    default: 1
+    description: Working Mode
+    range:
+      from: 0
+      to: 3
+      step: 1
+    
+  - name: sample_rate
+    type: int
+    default: 5
+    description: Sampling Ratj
+    range:
+      from: 1
+      to: 10
+      step: 2
+  
+  - name: enable_feature
+    type: bool
+    default: true
+    description: Whether enable this feature
