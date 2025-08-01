@@ -1,8 +1,8 @@
-# Dynamic Parameter Node
+# Dynamic Parameter in ROS2
 
 [English](README.md) | [中文](README_CN.md)
 
-This is a ROS2 dynamic parameter node that allows you to define dynamically adjustable parameters through YAML configuration files.
+This ROS2 pkg allows you to define dynamically adjustable parameters through YAML configuration files.
 
 ## Features
 
